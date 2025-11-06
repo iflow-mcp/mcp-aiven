@@ -1,5 +1,5 @@
 [project]
-name = "mcp-aiven"
+name = "iflow-mcp_mcp-aiven"
 version = "0.1.4"
 description = "An MCP server for Aiven."
 readme = "README.md"
